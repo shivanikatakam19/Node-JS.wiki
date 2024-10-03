@@ -1,0 +1,187 @@
+* JavaScript(JS) is a high-level, interpreted programming language primarily used to make web pages interactive.
+* Used for both frontend (client-side) and backend (server-side) development, among other areas.
+* All major browsers support it.
+
+### Variables in JavaScript:
+
+* Variables are containers for storing data and they can declared in 4 ways:
+   
+   1. Automatically
+   1. using "let"
+   1. using "var"
+   1. using "const"
+
+Declaring variables automatically:
+
+![image](https://github.com/user-attachments/assets/ddb24164-01dc-4956-91cb-9b8adba62b60)
+
+using "let":
+
+![image](https://github.com/user-attachments/assets/d20b6efb-b752-40a1-9208-80dc35e16944)
+
+using "var":
+
+* The "var" keyword is used in JS code from 1995 to 2015. 
+* It should only be used in code written for older browsers.
+
+![image](https://github.com/user-attachments/assets/99a184dc-e2c7-4df0-8e9c-37208d9d00ea)
+
+using "const":
+
+* These are constant values and cannot be changed.
+
+![image](https://github.com/user-attachments/assets/799cb7f2-40a3-48dc-8d93-6d244a04a846)    
+![image](https://github.com/user-attachments/assets/0cd59b37-4ae0-4d0f-a933-b41947301ba0)
+
+### JavaScript Identifiers:
+
+* All JavaScript variables must be identified with unique names.
+* These unique names are called identifiers.
+* Identifiers can be short names (like x and y) or more descriptive names (age, sum, totalVolume).
+* The general rules for constructing names for variables (unique identifiers) are:
+    1. Names can contain letters, digits, underscores, and dollar signs.
+    1. Names must begin with a letter.
+    1. Names can also begin with $ and _ .
+    1. Names are case sensitive (y and Y are different variables).
+    1. Reserved words (like JavaScript keywords) cannot be used as names.
+
+* We can declare many variables in one statement:
+
+   **let person = "John Doe", carName = "Volvo", price = 200;**
+
+### JavaScript Datatypes
+
+1. String
+1. Number
+1. Bigint
+1. Boolean
+1. Undefined
+1. Null
+1. Symbol
+1. Object
+
+**The Object Datatype:**
+* The object data type can contain both built-in objects, and user-defined objects:
+* Built-in object types can be objects, arrays, dates, maps, sets, intarrays, floatarrays, promises, and more.
+
+* A JS variable can hold any type of data.
+* To operate on variables, it is important to know something about the type.
+* Without data types, a computer cannot safely solve this:
+  > let x = 16 + "Volvo";
+
+  Note: When adding a number and a string, JavaScript will treat the number as a string.
+
+* JavaScript evaluates expressions from left to right. Different sequences can produce different results:
+  > let x = 16 + 4 + "Volvo";   
+  > 20Volvo // the output of the above statement
+
+* JavaScript types are dynamic
+  > let x;          // Now x is undefined   
+  > x = 5;          // Now x is a Number   
+  > x = "John";     // Now x is a String
+
+**Strings:**   
+![image](https://github.com/user-attachments/assets/c7c9a304-c79d-4d19-bb3b-4dd3f2e5b489)
+
+**Numbers:**   
+![image](https://github.com/user-attachments/assets/2995e963-7df1-4217-84a5-0a47e6ec3d18)
+
+**Bigint:**    
+![image](https://github.com/user-attachments/assets/f3001ed4-ea9d-4a62-932f-472d30d924fb)
+
+**Boolean:**   
+![image](https://github.com/user-attachments/assets/eaa04244-1624-4254-ab0a-f68690f0f8f6)   
+![image](https://github.com/user-attachments/assets/ffaeb02f-75b5-4c82-a821-a6f85a8d9abb)
+
+**Undefined:**   
+![image](https://github.com/user-attachments/assets/2c913dab-d497-483b-9830-263d69ae2ad1)
+
+**Null:**   
+![image](https://github.com/user-attachments/assets/9a19c13f-87d8-4fe0-b6e7-8554b25a4f1a)
+
+**Object:**   
+![image](https://github.com/user-attachments/assets/852a19a8-4542-4206-9ad8-bbc698cac257)
+
+### Operators in JavaScript:
+
+1. Arithmetic Operators
+1. Comparison (Relational) Operators
+1. Bitwise Operators
+1. Logical Operators
+1. Assignment Operators
+1. Special Operators
+
+**Arithmetic Operators:**
+* Arithmetic operators are used to perform arithmetic operations on the operands. The following operators are known as JavaScript arithmetic operators.
+![image](https://github.com/user-attachments/assets/8bcea36f-37a2-4390-bb79-e9a132402519)
+
+**Comparison (Relational) Operators:**   
+![image](https://github.com/user-attachments/assets/2e422833-a0a5-4dea-8ed6-3ade23300169)   
+
+**Bitwise Operators:**   
+![image](https://github.com/user-attachments/assets/b4cc526c-8068-4670-8484-66f05fdbe631)
+
+**Logical Operators:**   
+![image](https://github.com/user-attachments/assets/a8b199f6-0456-4cc4-8c1e-bafa9e2a6ca8)   
+
+**Assignment Operators:**   
+![image](https://github.com/user-attachments/assets/5619c02c-679d-4686-9923-758d9a42f453)   
+![image](https://github.com/user-attachments/assets/4c041dcf-0b77-4693-bd72-7270a9132381)   
+
+**Special Operators:**   
+![image](https://github.com/user-attachments/assets/922de55a-099a-4d8a-9aed-7a08efb5bd77)
+
+* Terenary Operator   
+![image](https://github.com/user-attachments/assets/436ec554-eb7d-44d9-b2a8-23420f2abe66)   
+
+![image](https://github.com/user-attachments/assets/0c2e4137-3b98-403e-bdb0-13fb7d6a9126)   
+
+* typeof Operator   
+The JavaScript typeof operator returns the data type of a variable or expression.   
+
+![image](https://github.com/user-attachments/assets/fd531662-fba1-45d6-b69b-f06da51b2b7c)   
+
+### Control Flow (if statements, loops)
+
+**Statements**
+
+* if-else
+* switch
+* break
+* continue
+* return
+
+**if-else:**
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+
+
+
