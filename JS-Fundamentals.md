@@ -152,6 +152,31 @@ The JavaScript typeof operator returns the data type of a variable or expression
 * return
 
 **if-else:**
+![image](https://github.com/user-attachments/assets/d51db6a0-dff3-43e8-85c0-27ad8c45958a)    
+![image](https://github.com/user-attachments/assets/ff0c3e00-254a-4fb1-b13e-d254fcebd721) 
+
+**switch without break:**  
+![image](https://github.com/user-attachments/assets/f33ab9c8-578b-44b6-a47e-c2f89a933bda)   
+
+**switch  with break:**   
+![image](https://github.com/user-attachments/assets/30c7c0df-b60b-4f45-88f9-a5f27fa2053d)
+
+**Loops**
+
+**for:**   
+![image](https://github.com/user-attachments/assets/23fc356f-db5a-4f2b-9e98-cd46f8a93962)
+
+**while, do-while:**   
+![image](https://github.com/user-attachments/assets/af3c8f06-9cdc-4ab6-954f-2f284a719bba)   
+
+**Control flow modifiers:**   
+![image](https://github.com/user-attachments/assets/defeb02e-49a4-4ec9-815e-28f3473f68ef)   
+
+
+### Functions and Scope:
+
+
+
 
 
 
