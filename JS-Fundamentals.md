@@ -211,6 +211,68 @@ JavaScript functions are defined with the function keyword.
 * An IIFE is a function that runs immediately after it’s defined. This is often used to avoid polluting the global namespace or to create isolated scopes.   
 ![image](https://github.com/user-attachments/assets/ca235347-f875-4d7e-a90d-f5142d10c1d2)   
 
+**Scope:**   
+* Scope refers to the accessibility of variables and functions in different parts of the program.
+* It determines where variables, functions, and objects can be referenced or accessed.   
+   
+**1. Global Scope**
+* Variables declared outside of any function or block are considered to have global scope. 
+* These variables can be accessed and modified from anywhere in the code.   
+![image](https://github.com/user-attachments/assets/d57b94f9-14f1-4534-b4c2-56707e4c118e)
+
+**2. Local/Function Scope**
+* Variables declared inside a function are limited to the local scope of that function, meaning they cannot be accessed from outside the function.   
+![image](https://github.com/user-attachments/assets/991d09c7-9f31-43ef-b8c5-0448a8236fb3)   
+
+**3. Block Scope (introduced in ES6) ** 
+* variables declared using let and const inside blocks (such as loops, conditionals, etc.) are scoped to that specific block.   
+![image](https://github.com/user-attachments/assets/8f0503ef-a0eb-4687-83d9-70be2912d60f)   
+ 
+**4. Lexical Scope**   
+![image](https://github.com/user-attachments/assets/bc06eddf-6908-4ec4-83fd-d09272dd4ad1)
+
+
+### Arrays
+* An array is an ordered collection of items (called elements) stored at indexed positions. 
+* Arrays in JavaScript can store different types of data (numbers, strings, objects, etc.), and their length is dynamic, meaning they can grow or shrink as needed. 
+
+**Creating and Accessing Elements in Arrays:**   
+![image](https://github.com/user-attachments/assets/708e3a2c-e372-4484-b3eb-a3b41f48a781)   
+
+**Modifying Array Elements:**    
+![image](https://github.com/user-attachments/assets/88f9c37d-8aa7-476a-b5a5-8b75431e1082)
+
+**Common Array Methods:**   
+![image](https://github.com/user-attachments/assets/b3612f0d-953a-4bf7-a04b-2f5567dc7d2e)    
+![image](https://github.com/user-attachments/assets/375b891a-a35a-4d41-ba5e-642afd452b78)
+
+**Looping through Arrays:**   
+![image](https://github.com/user-attachments/assets/a2a984f1-42e2-4892-851a-270960e2b99a)
+
+
+### Objects
+* An object is an unordered collection of key-value pairs (also known as properties).
+* Objects are commonly used to represent more complex data structures.
+
+**Creating and Accessing Elements in Objects:**   
+![image](https://github.com/user-attachments/assets/921899b2-838c-4d53-abf0-14360e7bd751)   
+
+**Modifying Object Properties:**   
+![image](https://github.com/user-attachments/assets/1a48a4c8-1ca1-426b-97e1-8b25811fd87d) 
+
+**Methods in Objects:**   
+![image](https://github.com/user-attachments/assets/207159de-5a71-427a-a7b5-e84ee1829daf)  
+
+**Common Object Methods:**   
+![image](https://github.com/user-attachments/assets/cec73feb-8451-403c-8187-4c3ae1ab6652)   
+![image](https://github.com/user-attachments/assets/f37c40b1-ac74-485b-8839-1fd4cad4219c)
+
+**Looping through Objects:**   
+![image](https://github.com/user-attachments/assets/7106033a-d6d1-4f23-aa5d-5fb3080b9e07)
+
+
+
+
 
 
 
