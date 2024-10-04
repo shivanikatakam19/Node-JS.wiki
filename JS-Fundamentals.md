@@ -175,6 +175,46 @@ The JavaScript typeof operator returns the data type of a variable or expression
 
 ### Functions and Scope:
 
+JavaScript functions are defined with the function keyword.  
+
+1. Function Declaration   
+* A function declaration is the most common way to define a function in JavaScript. It starts with the function keyword, followed by the function name, parentheses () that can hold parameters, and curly braces {} that contain the code to be executed.   
+![image](https://github.com/user-attachments/assets/55fb3d54-0968-48a9-ada0-cd2fd8aabb57)   
+
+2. Function Expression   
+* A function expression defines a function as part of an expression. The function can be anonymous (no name) or named.   
+![image](https://github.com/user-attachments/assets/64566a03-8e2c-4e67-85fc-d8d2bd627266)
+
+3. Anonymous Function   
+* An anonymous function is a function without a name. It’s typically used as a callback or inside function expressions.   
+![image](https://github.com/user-attachments/assets/28fb9caa-215b-4709-8f54-ced2c75060fa)   
+
+4. Arrow Function(ES6)   
+* An arrow function provides a shorter syntax for writing functions, introduced in ES6. It uses the => syntax and is often used for callbacks and functional programming.   
+![image](https://github.com/user-attachments/assets/291eb594-2cfb-4283-9a5d-630466a96bc1)   
+* Arrow functions implicitly return the result when written on one line without curly braces {}
+
+5. Parameters and Arguments
+* Parameters are the variables listed in the function declaration, used to receive values.
+* Arguments are the actual values passed to the function when invoking it.   
+![image](https://github.com/user-attachments/assets/d483f9f9-db2f-4afe-82b8-6c7a0852f101)   
+
+6. Return Value
+* Functions can return values using the return keyword. When return is used, the function stops executing and the value is returned to the caller.   
+![image](https://github.com/user-attachments/assets/f30dcf56-e0bf-4718-bacc-fc69d82e684d)
+
+7. Default Parameters (ES6)
+* Default parameters allow you to initialize function parameters with default values if no arguments are passed or if undefined is passed.   
+![image](https://github.com/user-attachments/assets/3e2b0fee-1a0e-4f5c-bf3b-da1ffadbf018)
+
+8. Immediately Invoked Function Expression (IIFE)
+* An IIFE is a function that runs immediately after it’s defined. This is often used to avoid polluting the global namespace or to create isolated scopes.   
+![image](https://github.com/user-attachments/assets/ca235347-f875-4d7e-a90d-f5142d10c1d2)   
+
+
+
+
+
 
 
 
