@@ -17,7 +17,23 @@ Example:
 
 ### FS Module
 
+* The Node.js file system module allows you to work with the file system on your computer.
 
+**Read Files:**   
+![image](https://github.com/user-attachments/assets/9f36fae4-25bd-444d-a319-8e5a918aa107)   
 
+demo.html   
+![image](https://github.com/user-attachments/assets/71ce2f9f-0497-4049-8616-9cfe72bf01a9)
 
+Output:   
+![image](https://github.com/user-attachments/assets/38b1af27-1736-4eaa-88d4-eabf55cd9e55)
 
+**Create Files:**   
+* writeFile() and appendFile() are used to update the existing files and create new files.
+![image](https://github.com/user-attachments/assets/ca0b0cd4-6064-48a5-b3d7-d5a323ed0067)
+
+**Delete Files:**   
+![image](https://github.com/user-attachments/assets/b2c2c49b-0876-4b5b-bf40-7e59f0f95201)
+
+**Rename Files:**   
+![image](https://github.com/user-attachments/assets/8d9ee5e7-bc05-4b12-9fdf-1e4cb034a18e)
