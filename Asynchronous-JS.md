@@ -22,5 +22,39 @@ Difference between callback and callback hell:
 A promise can be in one of three states:
 * Pending: The promise is waiting for something to finish. For example, waiting for data to load from a website.
 * Fulfilled: The promise has been completed successfully. The data you were waiting for is now available.
-* Rejected: The promise has failed. Maybe there was a problem, like the server not responding.   
+* Rejected: The promise has failed. There may be a problem, like the server not responding.   
+
+* The promise constructor takes only one argument which is a callback function
+* The callback function takes two arguments, resolve and reject
+     * Perform operations inside the callback function and call resolve if everything goes well.
+     * If desired operations do not go well then call reject.
+
+![image](https://github.com/user-attachments/assets/b2cd71e0-9adb-4b1c-bae3-5baf77b839c5)
+
+**Handling Multiple Promises:**
+1. using promise.all()   
+![image](https://github.com/user-attachments/assets/e78d1e66-d196-4b9e-8f28-412413939650)   
+
+2. using promise.isSettled()   
+![image](https://github.com/user-attachments/assets/d2c6372e-ddbd-4b0b-baa7-c35bdb796b56)
+
+3. using promise.race()   
+![image](https://github.com/user-attachments/assets/53d47d70-ea2c-4eae-a2b8-eb1e205464d4)
+
+4. using promise.any() and finally()   
+![image](https://github.com/user-attachments/assets/33e58215-c98a-489d-887a-c5864089e4d8)
+
+**Chaining Promises:**   
+![image](https://github.com/user-attachments/assets/2a6e6258-69bd-4ae7-ad64-62df1a0ba3ff)
+
+### Async and await
+
+* The async function allows us to write promise-based code as if it were synchronous. This ensures that the execution thread is not blocked.
+* The await keyword is used to wait for a promise to resolve. It can only be used within an async block.   
+![image](https://github.com/user-attachments/assets/eb339db3-2f61-4f92-9b21-7930f314abb5)
+
+
+
+
+
 
